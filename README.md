@@ -1,7 +1,7 @@
 # Registre de reunions – Projecte Scrum
 
 ## Reunió 1 – Project Kick-off Meeting
-**Data:** 29 de novembre de 2026
+**Data:** 24 de novembre de 2026
 
 **Objectiu:** Establir les bases del projecte i definir l'organització de l'equip.
 
